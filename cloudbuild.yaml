@@ -1,0 +1,9 @@
+steps:
+  - name: "arvinmiv"
+    args:
+      [
+        "functions",
+        "deploy",
+        "--runtime=python312"
+        ]
+    timeout: "1200s"
